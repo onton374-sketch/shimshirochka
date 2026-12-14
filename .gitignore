@@ -1,0 +1,4 @@
+preview-*.png
+shots/
+node_modules/
+*.mjs
